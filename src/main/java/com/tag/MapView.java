@@ -1,3 +1,5 @@
+package com.tag;
+
 import game.map.LevelManager;
 import game.map.MapData;
 import game.map.MapLoader;

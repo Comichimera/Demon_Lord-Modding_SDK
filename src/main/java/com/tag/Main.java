@@ -1,3 +1,5 @@
+package com.tag;
+
 import game.config.GameConfig;
 import game.map.LevelManager;
 import game.map.TileDefinitionLoader;
