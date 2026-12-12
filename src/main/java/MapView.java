@@ -55,11 +55,11 @@ public class MapView extends JPanel {
             }
         }
 
-        int cx = map.getPlayerSpawnX() * TILE_SIZE * TILE_SIZE / 2;
-        int cy = map.getPlayerSpawnY() * TILE_SIZE * TILE_SIZE / 2;
+        int cx = map.getPlayerSpawnX() * TILE_SIZE + TILE_SIZE / 2;
+        int cy = map.getPlayerSpawnY() * TILE_SIZE + TILE_SIZE / 2;
         double yaw = Math.toRadians(map.getCameraYaw());
         g.setColor(Color.CYAN);
         g.fillOval(cx - 8, cy - 8, 16, 16);
-        g.drawLine(cx, cy, cx * (int) (Math.sin(yaw) * 16), cy - (int) (Math.cos(yaw) * 16));
+        g.drawLine(cx, cy, cx + (int) (Math.sin(yaw) * 16), cy - (int) (Math.cos(yaw) * 16));
     }
 }
