@@ -1,4 +1,4 @@
-package com.tag;
+package com.tag.editor;
 
 import game.map.LevelManager;
 import game.map.MapData;
